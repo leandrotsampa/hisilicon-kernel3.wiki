@@ -17,5 +17,5 @@ make hi3798cv200_linux_defconfig
 
 ## Compile
 ```shell
-make
+make uImage
 ```
