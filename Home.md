@@ -1,1 +1,1 @@
-Welcome to the hisilicon-kernel3 wiki!
+Welcome to the Hisilicon Kernel v3.18.24 wiki!
